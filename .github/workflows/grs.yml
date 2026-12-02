@@ -20,7 +20,7 @@ jobs:
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=default
-          path: profile/stats.svg
+          path: profile/assets/stats.svg
           token: ${{ secrets.PAT_1 }}
 
       - name: Generate dark stats card
@@ -28,7 +28,7 @@ jobs:
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=codeSTACKr
-          path: profile/stats-dark.svg
+          path: profile/assets/stats-dark.svg
           token: ${{ secrets.PAT_1 }}
 
       - name: Generate top languages card
@@ -36,7 +36,7 @@ jobs:
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=default
-          path: profile/top-langs.svg
+          path: profile/assets/top-langs.svg
           token: ${{ secrets.PAT_1 }}
 
       - name: Generate dark top languages card
@@ -44,7 +44,7 @@ jobs:
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=codeSTACKr
-          path: profile/top-langs-dark.svg
+          path: profile/assets/top-langs-dark.svg
           token: ${{ secrets.PAT_1 }}
 
       - name: Commit cards
