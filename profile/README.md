@@ -55,6 +55,14 @@ Castvane is currently under active development. Explore the [organization's repo
 
 Castvane is a standalone project with an independently developed core. It is not affiliated with, endorsed by, or maintained by datarhei. References to datarhei Core describe a technical compatibility goal only.
 
+## Github Statistics
+
+[![Anurag's GitHub stats-Dark](./assets/stats-dark.svg#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
+[![Anurag's GitHub stats-Light](./assets/stats.svg#gh-light-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
+
+[![Top Langs](./assets/top-langs-dark.svg#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
+[![Top Langs](./assets/top-langs.svg#gh-light-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
+
 ---
 
 <div align="center">
